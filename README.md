@@ -131,7 +131,7 @@ chess play against chat chpt
     replyInput.value=''; selected=null; legal=[]; render();
   };
   if (typeof Chess === 'undefined') status.textContent = 'Could not load the chess rules library. Check your internet connection and reload.';
-  else render();
+  else render();index.html.
 })();
 </script>
 </body>
