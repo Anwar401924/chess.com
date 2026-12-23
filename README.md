@@ -1,5 +1,5 @@
 # chess.com
-chess play against chat chpt
+chess play against chat chat chpt
 <!doctype html>
 <html lang="en">
 <head>
